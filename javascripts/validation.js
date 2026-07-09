@@ -18,7 +18,7 @@ function emailValidation() {
   //confirmCellにerrorMessageを追加する
   confirmCell.appendChild(errorMessage);
 
-  //emailConfirmInputをaddEventListenerで常に見張って、inputで何か入力されたり消されたりしたら反応して、無名関数function()の中の処理を実行する
+  //emailConfirmInput内でinput処理が行われる度にaddEventListenerで常に見張って、無名関数function()の中の処理を実行する
   emailConfirmInput.addEventListener('input', function() {
     //定数はただの箱なので.valueであたい同士を比較する
     if (emailInput.value !== emailConfirmInput.value) {

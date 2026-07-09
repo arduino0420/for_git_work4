@@ -1,42 +1,79 @@
-<!DOCTYPE html>//HTMLを始めるよ①
-<html>//HTMLを始めるよ②
-  <head>//headを始めるよ
+<!DOCTYPE html>
+<!-- HTMLを始めるよ① -->
+<html>
+<!-- HTMLを始めるよ② -->
+  <head>
+  <!-- headを始めるよ -->
     <title>DIC cafe</title>
-    <link href="css/normalize.css" rel="stylesheet">//ブラウザのくせ直し
-    <link href="css/contact_validation.css" rel="stylesheet">//このサイトのCSS
-    <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@400;700&display=swap" rel="stylesheet">//Googleからかっこいいフォントを読み込む
-  </head>//headを終わるよ
-  <body>//bodyを始めるよ
-    <section class="section_inner">//section_innerという名前のsection
-      <div class="section_title">//section_titleという名前のdivの始まり
+    <link href="css/normalize.css" rel="stylesheet"> <!-- ブラウザのくせ直し -->
+    <link href="css/contact_validation.css" rel="stylesheet"> <!-- このサイトのCSS -->
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@400;700&display=swap" rel="stylesheet"> <!-- Googleからかっこいいフォントを読み込む -->
+  </head>
+  <!-- headを終わるよ -->
+  <body>
+  <!-- bodyを始めるよ -->
+    <section class="section_inner">
+    <!-- section_innerという名前のsection -->
+      <div class="section_title">
+      <!-- section_titleという名前のdivの始まり -->
         <h1>CONTACT</h1>
         <p>お問い合わせ</p>
-      </div>//section_titleという名前のdivの終わり
-      <form action="#" method="POST" id="form">//formで入力フォームの始まり//actionで送信先の指定//methodで提出の仕方//idでこの機能の名前を指定
-        <table class="contact">//contactという名前のテーブルを始める
-          <tr class="contact_line">//contact_lineという名前のtrを始める
-            <td class="contact_sign"><label for="name">お名前</label></td>//for="name"でid="name"と紐づける
-            <td class="contact_input"><input type="text" name="name" id="name"></td>//inputで入力できる箱だよ//typeで入力の種類を指定//nameでこの入力の名前を指定//idでこの入力の名前を指定
+      </div>
+      <!-- section_titleという名前のdivの終わり -->
+      <form action="#" method="POST" id="form">
+      <!-- formで入力フォームの始まり -->
+      <!-- actionで送信先の指定 -->
+      <!-- methodで提出の仕方 -->
+      <!-- idでこの機能の名前を指定 -->
+        <table class="contact">
+        <!-- contactという名前のテーブルを始める -->
+          <tr class="contact_line">
+          <!-- contact_lineという名前のtrを始める -->
+            <td class="contact_sign"><label for="name">お名前</label></td>
+            <!-- for="name"でid="name"と紐づける -->
+            <td class="contact_input"><input type="text" name="name" id="name"></td>
+            <!-- inputで入力できる箱だよ -->
+            <!-- typeで入力の種類を指定 -->
+            <!-- nameでこの入力の名前を指定 -->
+            <!-- idでこの入力の名前を指定 -->
           </tr>
-          <tr class="contact_line">//contact_lineという名前のtrを始める
+          <tr class="contact_line">
+          <!-- contact_lineという名前のtrを始める -->
             <td class="contact_sign"><label for="email">Eメール</label></td>
             <td class="contact_input"><input type="email" name="email" id="email"></td>
           </tr>
-          <tr class="contact_line">//contact_lineという名前のtrを始める
+          <tr class="contact_line">
+          <!-- contact_lineという名前のtrを始める -->
             <td class="contact_sign"><label for="email_confirm">Eメール(確認)</label></td>
             <td class="contact_input"><input type="email" name="email_confirm" id="email_confirm"></td>
           </tr>
-          <tr class="contact_content">//contact_contentという名前のtrを始める
+          <tr class="contact_content">
+          <!-- contact_contentという名前のtrを始める -->
             <td class="contact_sign"><label for="content">内容</label></td>
             <td class="contact_input"><textarea name="content" id="content"></textarea></td>
           </tr>
-        </table>//テーブルの終わり
-          <div class="contact_btn_area">//contact_btn_areaのdivの始まり
-            <button type="reset" class="contact_btn reset_btn">リセット</button>//buttonという種類//typeはresetでformの中身を全部消す//classでこのボタンの名前//
-            <button type="submit" class="contact_btn submit_btn">送信する</button>//buttonという種類//typeでformの内容を送信する//classでこのボタンの名前
-          </div>//contact_btn_areaのdivの終わり
-      </form>//formの終わり
-    </section>//sectionの終わり
-    <script type="text/javascript" src="javascripts/validation.js"></script>//JavaScriptを読み込む//必ずbodyの最後に書くこと
-  </body>//bodyを終わるよ
-</html>//HTMLを終わるよ②
+        </table>
+        <!-- テーブルの終わり -->
+          <div class="contact_btn_area">
+          <!-- contact_btn_areaのdivの始まり -->
+            <button type="reset" class="contact_btn reset_btn">リセット</button>
+            <!-- buttonという種類 -->
+            <!-- typeはresetでformの中身を全部消す -->
+            <!-- classでこのボタンの名前 -->
+            <button type="submit" class="contact_btn submit_btn">送信する</button>
+            <!-- buttonという種類 -->
+            <!-- typeでformの内容を送信する -->
+            <!-- classでこのボタンの名前 -->
+          </div>
+          <!-- contact_btn_areaのdivの終わり -->
+      </form>
+      <!-- formの終わり -->
+    </section>
+    <!-- sectionの終わり -->
+    <script type="text/javascript" src="javascripts/validation.js"></script>
+    <!-- JavaScriptを読み込む -->
+    <!-- 必ずbodyの最後に書くこと -->
+  </body>
+  <!-- bodyを終わるよ -->
+</html>
+<!-- HTMLを終わるよ② -->

@@ -1,29 +1,28 @@
-<!DOCTYPE html>
-<html>
-  <head>
-    <title>DIC cafe</title>
-    <link href="css/normalize.css" rel="stylesheet">
-    <link href="css/sale.css" rel="stylesheet">
-    <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@400;700&display=swap" rel="stylesheet">
-  </head>
-  <body>
-    <section class="section_inner">
-      <div class="section_title">
+<!DOCTYPE html>//HTMLの開始宣言
+<html>//HTML始めるよ
+  <head>//headの始まり
+    <title>DIC cafe</title>//webページのタイトル
+    <link href="css/normalize.css" rel="stylesheet">//ブラウザのくせ直し
+    <link href="css/sale.css" rel="stylesheet">//sale.cssの読み込み
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@400;700&display=swap" rel="stylesheet">//googleのかっこいいフォントを読み込む
+  </head>//headの終わり
+  <body>//bodyの始まり
+    <section class="section_inner">//section_innerというsection
+      <div class="section_title">//section_titleというdiv
         <h1>コーヒー豆販売</h1>
       </div>
     </section>
-
-    <section class="section_inner menu_section">
-      <div class="center">
+    <section class="section_inner menu_section">//section_inner menu_sectionというsection
+      <div class="center">//centerというdiv
         <h1 class="menu_title">ラインナップ</h1>
       </div>
-      <ul class="menu_list coffee_menu">
+      <ul class="menu_list coffee_menu">//ulでリストの一覧作るよ//名前はmenu_listとcoffee_menu
         <li class="caffee_menu_list_item">
           <div class="caffee_menu_content">
             <h2 class="menu_item_title">オリジナルブレンド200g</h2>
             <p class="caffee_menu_price">500円</p>
           </div>
-          <img src="images/sample_cafe1.jpg" class="caffee_menu_image">
+          <img src="images/sample_cafe1.jpg" class="caffee_menu_image">//画像の読み込み
         </li>
         <li class="caffee_menu_list_item">
           <div class="caffee_menu_content">
@@ -48,31 +47,31 @@
         </li>
       </ul>
       <h2>送料のご案内</h2>
-      <ul>
-        <li>・合計金額が2000円未満で送料500円</li>
+      <ul>//ulでリストの一覧を作るよ
+        <li>・合計金額が2000円未満で送料500円</li>//項目を箇条書き
         <li>・2000円以上で250円</li>
         <li>・3000円以上で無料</li>
       </ul>
     </section>
-    <section class="section_inner">
+    <section class="section_inner">//section_innerというsection
       <h2>ご注文</h2>
-      <form>
+      <form>//formでフォームを作るよ
         <p>商品を選択してください</p>
         <div>
-          <select id="product" required>
-            <option hidden value="0">選択してください</option>
+          <select id="product" required>//selectでプルダウンメニューを作れる//idはここの名前であり選択されたものが入る場所//requiredは必ず選んでねという意味
+            <option hidden value="0">選択してください</option>//selsectの中のoptionを作る//hiddenでリストの中には表示させないでね
             <option value="1">オリジナルブレンド200g 500円</option>
             <option value="2">オリジナルブレンド500g 900円</option>
             <option value="3">スペシャルブレンド200g 700円</option>
             <option value="4">スペシャルブレンド500g 1200円</option>
           </select>
           <p>数量を選択してください</p>
-          <input type="number" min="1" max="5" id="number" required>
+          <input type="number" min="1" max="5" id="number" required>//inputして//type="number"で数字を入力できるようにする//idでこの欄に名前をつけてかつ入力されたものに代入というよりアクセスされるようになるのか
         </div>
         <br>
-        <input type="button" class="btn" value="追加" onclick="add()">
-        <input type="button" class="btn" value="合計金額" onclick="calc()">
-      </form>
+        <input type="button" class="btn" value="追加" onclick="add()">//inputタグのbuttonタイプ//classで名前をつける//valueでボタンの中の文字を決める//onclickでクリックされたらadd()という関数を実行する
+        <input type="button" class="btn" value="合計金額" onclick="calc()">//inputタグのbuttonタイプ//classで名前をつける//valueでボタンの中の文字を決める//onclickでクリックされたらcalc()という関数を実行する
+      </form>//formの終了
     </section>
     <script type="text/javascript" src="javascripts/sale.js"></script>
   </body>

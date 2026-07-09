@@ -81,9 +81,11 @@ body {
   padding: 20px;
   background: #d14539;
 }
+/*文字の色を赤色にして*/
 .email_error_message {
   color: #d14539;
 }
+/*背景を赤色にして*/
 .email_input_error {
   background-color: rgba(230,169,171,.5);
 }
